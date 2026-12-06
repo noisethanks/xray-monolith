@@ -20,6 +20,13 @@ Research and testing for fixes, features, and enhancements to the xray-monolith 
 - Proper join and lock for CTextureDescrMngr's THM loader threads ([#705](https://github.com/themrdemonized/xray-monolith/pull/705))
 - Use-after-free in vid_modes_string (get_resolutions) ([#698](https://github.com/themrdemonized/xray-monolith/pull/698))
 - Thread safety in bullet particles ([#660](https://github.com/themrdemonized/xray-monolith/pull/660))
+- Fix/locator m files ([#781](https://github.com/themrdemonized/xray-monolith/pull/781))
+- Dedupe repeated frames when loading .seq textures - ([#793](https://github.com/themrdemonized/xray-monolith/pull/793))
+- Make FS_file_list safe when its list pointer is NULL - ([#802](https://github.com/themrdemonized/xray-monolith/pull/802))
+- ui: release keyboard capture when the capturing window is detached - ([#814](https://github.com/themrdemonized/xray-monolith/pull/814))
+- xrMemory: keep realloc growth zeroed after an in place shrink - ([#859](https://github.com/themrdemonized/xray-monolith/pull/859))
+- lmarshal: raise when a stored function's bytecode fails to load - ([#860](https://github.com/themrdemonized/xray-monolith/pull/860))
+- NET_Packet: fail on writes past the 16 KB buffer in release builds - ([#861](https://github.com/themrdemonized/xray-monolith/pull/861))
 
 ## Support Development
 
