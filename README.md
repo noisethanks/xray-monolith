@@ -6,8 +6,7 @@ Research and testing for fixes, features, and enhancements to the xray-monolith 
 - **Installation:** see the release notes for each build, since steps may change between releases
 - **Reporting issues:** [GitHub Issues](https://github.com/noisethanks/xray-monolith-canary/issues) or the [G.A.M.M.A server thread](https://discord.com/channels/912320241713958912/1552579813028528198), with your crash log and the build version
 - **Going back:** reinstall the latest mainline MT build
-- **What's in progress:** [Task Board](https://github.com/users/noisethanks/projects/5/views/1)
-
+  
 ## Upstream Contributions
 
 ### Features
